@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "The Quiet Rise of On-Device AI",
+    "description": "Why more smart features now run on your phone instead of a distant server.",
+    "category": "Technology",
+    "author": "Priya Raman",
+    "date": "2026-12-14",
+    "image": "https://picsum.photos/seed/circuit/600/400"
+  },
+  {
+    "id": 2,
+    "title": "A Weekend in Pondicherry",
+    "description": "French Quarter walks, seaside mornings and cafés worth lingering in.",
+    "category": "Travel",
+    "author": "Arjun Mehta",
+    "date": "2026-12-02",
+    "image": "https://picsum.photos/seed/beach/600/400"
+  },
+  {
+    "id": 3,
+    "title": "Building a Calmer Morning",
+    "description": "Small habits that make the first hour of the day feel less rushed.",
+    "category": "Lifestyle",
+    "author": "Sara Thomas",
+    "date": "2026-11-21",
+    "image": "https://picsum.photos/seed/coffee/600/400"
+  },
+  {
+    "id": 4,
+    "title": "Getting Started with React",
+    "description": "Components, props and state explained for absolute beginners.",
+    "category": "Technology",
+    "author": "Daniel Kim",
+    "date": "2026-11-09",
+    "image": "https://picsum.photos/seed/laptop/600/400"
+  },
+  {
+    "id": 5,
+    "title": "Slow Travel Through the Nilgiris",
+    "description": "Ride the mountain railway past tea gardens and misty hills.",
+    "category": "Travel",
+    "author": "Meera Iyer",
+    "date": "2026-10-27",
+    "image": "https://picsum.photos/seed/hills/600/400"
+  },
+  {
+    "id": 6,
+    "title": "Cooking with What You Have",
+    "description": "Turn leftover ingredients into simple, satisfying weeknight meals.",
+    "category": "Lifestyle",
+    "author": "Lina Joseph",
+    "date": "2026-10-12",
+    "image": "https://picsum.photos/seed/kitchen/600/400"
+  }
+]
